@@ -1,0 +1,10 @@
+{
+  "GAISMCP": {
+    "command": "npx",
+    "args": ["-y", "@advdylantest/advantech-gais-mcp@latest"]
+    "env": {
+      "GRAFANA_URL": "http://your-grafana-server:3000",
+      "GRAFANA_API_KEY": "your-grafana-api-key"
+    },
+  }
+}

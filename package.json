@@ -1,0 +1,34 @@
+{
+  "name": "@advdylantest/advantech-gais-mcp",
+  "version": "1.0.4",
+  "bin": {
+    "gais-mcp": "./build/index.js"
+  },
+  "main": "./build/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "advantech",
+    "gais",
+    "mcp",
+    "server",
+    "grafana",
+    "prometheus"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A MCP server implementation for monitoring system status via Grafana and Prometheus",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.26",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
